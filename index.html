@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SCADA STORE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🛒 SCADA STORE</h1>
+      <p>Mudah • Murah • Cepat</p>
+    </header>
+
+    <main class="container">
+      <div class="produk">
+        <img src="kaos.webp" />
+        <h3>Kaos 3 Second</h3>
+        <p class="harga">Rp 150.000</p>
+        <button onclick="tambahKeranjang(1, 'Kaos Hitam', 150000)">
+          Tambah
+        </button>
+      </div>
+
+      <div class="produk">
+        <img src="sneakers.webp" />
+        <h3>Onitsuka Tiger</h3>
+        <p class="harga">Rp 2.600.000</p>
+        <button onclick="tambahKeranjang(2, 'Sepatu Sneakers', 2600000)">
+          Tambah
+        </button>
+      </div>
+
+      <div class="produk">
+        <img src="jaket.webp" />
+        <h3>Hoodie Greenlight</h3>
+        <p class="harga">Rp 350.000</p>
+        <button onclick="tambahKeranjang(3, 'Jaket Hoodie', 350000)">
+          Tambah
+        </button>
+      </div>
+    </main>
+
+    <section class="section">
+      <h2>🛒 Keranjang</h2>
+      <ul id="listKeranjang"></ul>
+      <p id="totalHarga">Total: Rp 0</p>
+    </section>
+
+    <section class="section">
+      <h2>📦 Checkout</h2>
+      <input type="text" id="nama" placeholder="Nama Pembeli" />
+      <textarea id="alamat" placeholder="Alamat Lengkap"></textarea>
+
+      <button class="checkout" onclick="checkout()">Checkout WhatsApp</button>
+      <button class="hapus" onclick="kosongkan()">Kosongkan Keranjang</button>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
